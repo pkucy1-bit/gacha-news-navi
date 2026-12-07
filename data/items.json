@@ -1,5 +1,20 @@
 [
  {
+  "id": "bandai-4582770076530000",
+  "maker": "バンダイ",
+  "name": "シクフォニ つまんでつなげてますこっと",
+  "price": 400,
+  "category": "ガシャポン",
+  "url": "https://gashapon.jp/products/detail.php?jan_code=4582770076530000",
+  "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262061_2.jpg",
+  "release_text": "2026年12月 第4週",
+  "release": "2026-12",
+  "variety": "全12種",
+  "age": "15才以上",
+  "description": "シクフォニがつまんでつなげてますこっとで登場！\nカニカンver.とボールチェーンver.含む全12種のラインナップです！",
+  "first_seen": "2026-12-07"
+ },
+ {
   "id": "gnews-c9d3f2a592d6e612",
   "kind": "news",
   "maker": "www.tv-tokyo.co.jp",
