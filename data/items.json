@@ -1,5 +1,149 @@
 [
  {
+  "id": "gnews-bfc6512a243715b2",
+  "kind": "news",
+  "maker": "電撃ホビーウェブ",
+  "name": "エスターバニー新ブランド「エスターバニーリトル」がソフビマスコットに！カプセルトイ「ESTHER BUNNY Little ソフビコレクション」が2027年1月8日（金）発売予定",
+  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8ybVIyZlZ3cE5rNDlDOFlzTDY2eTI1UVg4b3A5MXBkTHdHU3kwbFJBek9mUGhQOXBacGtqdHNlMy02c2U5MTJUTy1IMWd3RFpI?oc=5",
+  "date": "Tue, 22 Dec 2026 04:40:00",
+  "release": "2027-01",
+  "release_text": "2027年1月",
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "bushiroad-10321",
+  "maker": "ブシロードクリエイティブ",
+  "name": "マジで噛める！ 獅子舞",
+  "url": "https://capsule.bushiroad-creative.com/product/10321/",
+  "image": "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/11/17105352/majide_kameru_shishimai_CP_POP_0918_image-640x631.jpg",
+  "release_text": "2026年12月下旬発売予定",
+  "release": "2026-12",
+  "price": 500,
+  "variety": "全3種",
+  "age": "15歳以上",
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "qualia-2187",
+  "maker": "クオリア",
+  "name": "にっこりーノ　そらジローのなかまたち",
+  "url": "https://www.qualia-45.jp/product/view/2187",
+  "image": "https://www.qualia-45.jp/media/1/0/7/1/3/9/107139_255x296.jpg?t=1797914010",
+  "release": "2026-12",
+  "release_text": "2026年12月",
+  "price": 500,
+  "variety": "全5種",
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "skjapan-2612-yugioh",
+  "maker": "エスケイジャパン",
+  "name": "遊☆戯☆王シリーズ　モンスターぷちマスコット3",
+  "url": "https://www.sk-japan.co.jp/capsule-toy/archive/2612-yugioh",
+  "image": "https://www.sk-japan.co.jp/wp-content/uploads/2026/12/遊☆戯☆王シリーズ_モンスターぷちマスコット3_DPPOP_キャラとる-scaled.webp",
+  "release": "2026-12",
+  "release_text": "2026年12月",
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "skjapan-2612-kojimayoshio",
+  "maker": "エスケイジャパン",
+  "name": "小島よしお　ボイスマスコット",
+  "url": "https://www.sk-japan.co.jp/capsule-toy/archive/2612-kojimayoshio",
+  "image": "https://www.sk-japan.co.jp/wp-content/uploads/2026/12/小島よしお_ボイスマスコット_DPPOP_キャラとる-scaled.webp",
+  "release": "2026-12",
+  "release_text": "2026年12月",
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "gnews-7929944089a3e861",
+  "kind": "news",
+  "maker": "PR TIMES",
+  "name": "【山崎実業 新商品のお知らせ】お気に入りのカプセルトイを飾りながら収納できる壁付け収納棚や、マグネット付きのシリコーンバンドなど、新商品が発売になりました。",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96Qll5WEhEWmxHdE5RSzV5eW8yeUdRdlJaU1hXRW9UU3RSUGdVdG9mTG5GYjcwM1UzVmVfaE16Y1pzVTI0YXBfU2tDRVdraU50X0lfNzZicVMtZEN0bGRkVnRwWUIyMXVfSTNj?oc=5",
+  "date": "Tue, 22 Dec 2026 07:30:01",
+  "release": null,
+  "release_text": null,
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "gnews-4f9b110c59d5bc80",
+  "kind": "news",
+  "maker": "UNIVERSAL MUSIC JAPAN",
+  "name": "カプセルトイシリーズ最新作が12/24(木)より順次発売！",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MQ1RnckM3WWN1X1JvbVFVMllfYnkxUnZ4dngtX1p4Wk9GWDFrR01UamtEcXlyOS1EUjBkUHMtVzlvV2xPWDljVzlsTHM3a3F2R1JTSjFtUWYtRzZZNXpaenZLQVRhM0k?oc=5",
+  "date": "Tue, 22 Dec 2026 03:08:35",
+  "release": null,
+  "release_text": null,
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "gnews-1fe4f168096e6998",
+  "kind": "news",
+  "maker": "ONE PIECE.com",
+  "name": "バンダイのガシャポン®で「THE ONE PIECE めじるしアクセサリー」が発売決定！",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xalc0bUt4QlllYWpkb2lEd0Rsa3U5MWNCdHgzMkVTaWtVQWYxbFAyRlhQUk5MdTdXWTVKOHdiZzhLNU5xU3NwRUZUX21PeEFfWUk0dTV3?oc=5",
+  "date": "Tue, 22 Dec 2026 03:01:45",
+  "release": null,
+  "release_text": null,
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "gnews-17beb71ff1c44fc7",
+  "kind": "news",
+  "maker": "MUSIC LIFE CLUB",
+  "name": "BOØWYカプセルトイ・シリーズ最新作「BOØWY（ボウイ）」2企画全18種が12/24（木）より順次発売！",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxczVCSjJWdTkwTFhVWnE2QzlSUnJIUl9nTVpnbjFhaXpYblYtVUJJQ1UzaG1LV1dkUk9qbV9xOWxGLU1nUzJ6RkU3YnQtRUxzSUxFUmlaSTJGWmhjMWpNZG9B?oc=5",
+  "date": "Tue, 22 Dec 2026 03:02:35",
+  "release": null,
+  "release_text": null,
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "gnews-cdad369f58b67328",
+  "kind": "news",
+  "maker": "THE FIRST TIMES",
+  "name": "BOØWYカプセルトイシリーズ最新企画発売決定！シングル8種＆アルバム10種が勢ぞろい - 画像一覧（2/5）",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMDJ1S0ZfUUJvcWFzUkJDa1BuNnk3VnZlRlpvRmdGWjAwRE5MTGQxcGFjLTB0TUpZb25obWcxQzdqMjQ2MUhYVGRZamJjeV9VZnNRX2g0WFZ6WWxGeHlDYnVIWDlkNC1TYkZqaTBSR2F2LURhaEhYSHNkcFFqNm1CRw?oc=5",
+  "date": "Tue, 22 Dec 2026 06:45:17",
+  "release": null,
+  "release_text": null,
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "gnews-abf56df0ffed55ab",
+  "kind": "news",
+  "maker": "インサイド",
+  "name": "ミッキーマウスやプーさんが、可愛い3Dラテアートに！ガシャポン「ディズニーキャラクター」ミニチュアスイング全4種",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RSXpnQlVmNUNMa2dHbzJ4Q2Z1dTAxRll1ZTlNbnJQY3B3WEJneEhGakFNdENMdngzY3Z2cVZmM1BzUHdvdGJYMFpvWDRYQ0NGQV8tUHhueDR1MHJPQTZ3SkZ6dU9TVjBsYmc?oc=5",
+  "date": "Sun, 20 Dec 2026 22:30:02",
+  "release": null,
+  "release_text": null,
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "gnews-baa5a5d5ce9200a0",
+  "kind": "news",
+  "maker": "インサイド",
+  "name": "「ズートピア」ニックとジュディがぬくもりを感じるふわふわフロッキーに！プルートやマリーも揃った新作ガシャポン",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84SWY2dW9BdU5fbDRrZG82T1lSWExvSm95VUZUSHVHUHVwb2t2clBuVjZuWHljR0IzbU93eC01cURHd085YXM2MWluaGdrbTZTdi13RUtXRm1QTEJfRTlWdHdETjZYZlBkUUE?oc=5",
+  "date": "Mon, 21 Dec 2026 11:10:02",
+  "release": null,
+  "release_text": null,
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "gnews-d12fde13050d135a",
+  "kind": "news",
+  "maker": "Yahoo!ニュース",
+  "name": "ブラマジガールが可愛い過ぎ！「遊☆戯☆王シリーズ モンスターぷちマスコット」第3弾がカプセルトイにて発売（インサイド）",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA3eVpsaV9PVmJ1TGc3Y3kwXzk3TGo0SDNyU0F6T0lhdURTaW9nN0NtQkJydHNGZUZEMWFDSThSeWtZcHplaDh2Z2RXTjZ1LWk0eElYM25zSUdyODU0RXN1QVhEZlpkMDZKbHNxRlhJOV9OS3hNQWUwZWlzVEE3QUE?oc=5",
+  "date": "Sun, 20 Dec 2026 00:30:03",
+  "release": null,
+  "release_text": null,
+  "first_seen": "2026-12-23"
+ },
+ {
   "id": "bandai-4582770095005000",
   "maker": "バンダイ",
   "name": "黒子のバスケ ねむらせ隊2",
@@ -326,7 +470,7 @@
   "maker": "GUNDAM Official Website",
   "name": "ガシャポン「機動戦士ガンダム ROBOT魂 Miniature Collection2」が12月第4週より順次発売！「ストライクガンダム」「グフ」ほか全4種がラインナップ！",
   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80ckdlU2pVUHBqVW45Q3gwbDhsUFFXcFl5d3ZleGQxemQyM1c2UUdudzRKNGFURzF0QjFTZTFUQ3RDT3JoamVkOXFKaGpjaHRUVnpWMUVBeGVGdU9Xa1JlZG9FSFlFZUtV?oc=5",
-  "date": "Thu, 17 Dec 2026 11:42:16",
+  "date": "Fri, 18 Dec 2026 13:59:26",
   "release": null,
   "release_text": null,
   "first_seen": "2026-12-19"
@@ -535,7 +679,7 @@
   "maker": "Yahoo!ニュース",
   "name": "「見逃せない…！」『ドラクエ』新作カプセルトイの“人気モンスター全7種”に「ゴールドカラー熱い」「かわいい」（マグミクス）",
   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzUkJQaVpEOHpINU5ETEVvNGZMckZOcUcwa3drcUZOSklzMmlxVEJpN1NibExTOHBzR3pEd0h5YXpmRWotVnpORV9FUzJ6MkdXVVJMckd6d0MzNzZCYUxrQTRxRzd1Q3VRbzA1Mjd2WFZDZ1h3a1FFbkdkMllhWjQ?oc=5",
-  "date": "Sat, 19 Dec 2026 21:50:00",
+  "date": "Tue, 22 Dec 2026 04:41:00",
   "release": null,
   "release_text": null,
   "first_seen": "2026-12-19"
@@ -645,7 +789,7 @@
   "maker": "Yahoo!ニュース",
   "name": "虚無顔が可愛い「はむにぎり」カプセルトイ新商品が発売決定！ 手と足でつなげて連結できる「つながるマスコットチャーム」",
   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTklwU2pjbnhZOEpCMUdxS0NPV0d3YXNxTmxWNzdRd0ZaYmxGTXFaQzBSamgtU1NLQWVhSy1wZmdjWTVRNjFWNU9CZFFhYzFWVm43WnFuMGJ5dGlUczV3QnJLdkE5V3RucHFWblVFc1BfTHphV2w1emU0T1hjaXBReUtoYkVqaFVfNmZ1eENn?oc=5",
-  "date": "Thu, 17 Dec 2026 04:30:04",
+  "date": "Thu, 17 Dec 2026 04:56:09",
   "release": null,
   "release_text": null,
   "first_seen": "2026-12-18"
