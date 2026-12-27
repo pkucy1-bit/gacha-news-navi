@@ -1,5 +1,104 @@
 [
  {
+  "id": "stasto-angelbluetomei",
+  "maker": "スタンド・ストーンズ",
+  "name": "エンジェルブルー とうめいマスコット☆すぺーしー",
+  "url": "https://stasto.co.jp/products_ss/angelbluetomei/",
+  "image": "https://stasto.co.jp/web/wp-content/uploads/2026/09/AngelBlueTomei.jpg",
+  "release": "2027-01",
+  "release_text": "2027年01月発売",
+  "price": 300,
+  "first_seen": "2026-12-27"
+ },
+ {
+  "id": "stasto-%e3%82%a8%e3%83%b3%e3%82%b8%e3%82%a7%e3%83%ab%e3%83%96%e3%83%ab%e3%83%bc%e3%82%ad%e3%83%83%e3%82%ba-%e3%81%8b%e3%81%8a%e3%81%8b%e3%81%8a%e3%83%95%e3%82%a7%e3%82%a4%e3%82%b9%e3%83%9e%e3%82%b9%e3%82%b3",
+  "maker": "スタンド・ストーンズ",
+  "name": "エンジェルブルーキッズ かおかおフェイスマスコット",
+  "url": "https://stasto.co.jp/products_ss/%e3%82%a8%e3%83%b3%e3%82%b8%e3%82%a7%e3%83%ab%e3%83%96%e3%83%ab%e3%83%bc%e3%82%ad%e3%83%83%e3%82%ba-%e3%81%8b%e3%81%8a%e3%81%8b%e3%81%8a%e3%83%95%e3%82%a7%e3%82%a4%e3%82%b9%e3%83%9e%e3%82%b9%e3%82%b3/",
+  "image": "https://stasto.co.jp/web/wp-content/uploads/2026/09/AngelBlueKaokao.jpg",
+  "release": "2027-01",
+  "release_text": "2027年01月発売",
+  "price": 400,
+  "first_seen": "2026-12-27"
+ },
+ {
+  "id": "stasto-aooniobitsumejirushi",
+  "maker": "スタンド・ストーンズ",
+  "name": "青鬼 × オビツキューピー / OBQP めじるしマスコット",
+  "url": "https://stasto.co.jp/products_ss/aooniobitsumejirushi/",
+  "image": "https://stasto.co.jp/web/wp-content/uploads/2026/09/AooniObitsu.jpg",
+  "release": "2027-01",
+  "release_text": "2027年01月発売",
+  "price": 300,
+  "first_seen": "2026-12-27"
+ },
+ {
+  "id": "stasto-s14s15rp",
+  "maker": "スタンド・ストーンズ",
+  "name": "Cカークラフト 日産シルビア (S14＆S15) 編",
+  "url": "https://stasto.co.jp/products_ss/s14s15rp/",
+  "image": "https://stasto.co.jp/web/wp-content/uploads/2026/10/S14S15_A.jpg",
+  "release": "2027-01",
+  "release_text": "2027年01月発売",
+  "price": 400,
+  "first_seen": "2026-12-27"
+ },
+ {
+  "id": "stasto-hotdogvampmejirushi",
+  "maker": "スタンド・ストーンズ",
+  "name": "ホットドッグヴァンパイア めじるしマスコット",
+  "url": "https://stasto.co.jp/products_ss/hotdogvampmejirushi/",
+  "image": "https://stasto.co.jp/web/wp-content/uploads/2026/09/HotdogVampMejirushi.jpg",
+  "release": "2027-01",
+  "release_text": "2027年01月発売",
+  "price": 300,
+  "first_seen": "2026-12-27"
+ },
+ {
+  "id": "gnews-0f177c6924f9965f",
+  "kind": "news",
+  "maker": "Yahoo!ニュース",
+  "name": "カプセルトイ「スーパーマリオ めじるしアクセサリー ～ヨッシーコレクション～」が12月第4週に再販（GAME Watch）",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDUkItTGNrUjdEeFNJS202d3dQbkx4S2JIUTdNM0V6VmFRaWtKdng1WlFDbUJ0eWZmc1FJeXMtUEk0a3c5WEhheFR1LVZuek0zSGtZTE1Yc0tRRnBYeTdaT1lwM3F0azh2cDhQNlJpNWk2NHJQN0g5X2d4RmE4eE0?oc=5",
+  "date": "Sat, 26 Dec 2026 15:10:25",
+  "release": null,
+  "release_text": null,
+  "first_seen": "2026-12-27"
+ },
+ {
+  "id": "gnews-256d4ec3dc10b1a2",
+  "kind": "news",
+  "maker": "GAME Watch",
+  "name": "シリーズ第8弾、カプセルトイ「にゃんこ大戦争 スイングコレクション08」12月第4週に発売",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yQ0c0Zmdzd0swQ3JLZkJQemRYOXlIZFhaeVQ5Y1lsb3BHOVdodk1jUkxtcll3SU1nTDVEbFR2cHc1cDBUdnZPaU84Sk5KQTdpcXR4ZkpSV2I0WDB2dGlNSFlDVDB5QQ?oc=5",
+  "date": "Fri, 25 Dec 2026 15:00:00",
+  "release": null,
+  "release_text": null,
+  "first_seen": "2026-12-27"
+ },
+ {
+  "id": "gnews-01f7cd668dc1cd04",
+  "kind": "news",
+  "maker": "Yahoo!ニュース",
+  "name": "赤羽の天馬、収納ケースをカプセルトイに 発売40周年記念で (みんなの経済新聞ネットワーク)",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVGZVaUxTRG04V1NFYXA4dzRmTU5DQzdqM2EzcGp5U1F2M3RvVEFFSEJrRUZDZ1NQaS1Cb0ZRZFJ2UmV0WHc3VUJFQi1tZ25NZnhyT0FrT1JUdDdwTHV4djMzMVRpUGdzTnF5eE04TWV5WUNBVVRVRzF1a3hkZXdfSnZTcmZraldhN2kwV2ln?oc=5",
+  "date": "Thu, 24 Dec 2026 00:04:49",
+  "release": null,
+  "release_text": null,
+  "first_seen": "2026-12-27"
+ },
+ {
+  "id": "gnews-52338b2996749bd5",
+  "kind": "news",
+  "maker": "PR TIMES",
+  "name": "【カプセルトイ新商品】「ゆらゆらおさかなにゃんこ」が12月7日（月）から順次発売！",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tMnVWRzdZb3ZsQk5pZndpWUp4cl95aW9WbTI0WURPWXc5NF9aV19hOEFGU3Z2RWdIc3RrcmlRdVExNVoyVDhoTW9LZzA5cW9DTzhfeUQ3NWFNWHdqYXFQb1FaZF9SYzJSU3ZR?oc=5",
+  "date": "Fri, 04 Dec 2026 08:00:00",
+  "release": null,
+  "release_text": null,
+  "first_seen": "2026-12-27"
+ },
+ {
   "id": "bandai-4582769867309000",
   "maker": "バンダイ",
   "name": "パラッパラッパー めじるしアクセサリー",
@@ -90,7 +189,7 @@
   "maker": "Yahoo!ニュース",
   "name": "シリーズ第8弾、カプセルトイ「にゃんこ大戦争 スイングコレクション08」12月第4週に発売（GAME Watch）",
   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kWWEtRG1ETnBUQXFpUVpKTGtwTV9OcmRKRnpxMDlHbDUtc2psYnNMMnJvV1FYZ2ZKcUpETzJNQm85eWVsdWt6MWxaSExFVFEtQWF5UWthbjU2NVd3b3J0V3Z2RkRJajRyZlB1cDhDREVqV2xaM25IbTlBd0tnUnM?oc=5",
-  "date": "Fri, 25 Dec 2026 15:17:39",
+  "date": "Fri, 25 Dec 2026 15:00:00",
   "release": null,
   "release_text": null,
   "first_seen": "2026-12-26"
@@ -6736,7 +6835,7 @@
   "maker": "ウォーカープラス",
   "name": "【新作カプセルトイ】スヌーピーをモチーフにしたアクリルチャームは貝殻みたいなマーブルがかわいい！",
   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uLTRmaXpMd2RTQ3NaaVJQTzhlTnJuZ3RoNWp6Z3FpM2NyY0hQZHdaV0pQM1lBMHNwSnpxREdHTEJtajFocndrWWh5OTZkQ01QRkNJNnZR0gFbQVVfeXFMTTZxaUNJMlpYZU1sbk1pOVh3LXI1VVM2dS1UZnpDNlJiY2x6Um9iNXI3OEVBdzRYYzRCSk1NdXVYZTgwUmZBLXlyakhVRmtPRGtoa1lQcWcxLVE0TQ?oc=5",
-  "date": "Mon, 07 Dec 2026 08:00:00",
+  "date": "Thu, 24 Dec 2026 08:00:00",
   "release": null,
   "release_text": null,
   "first_seen": "2026-11-30"
@@ -34678,6 +34777,17 @@
   "first_seen": "2026-07-31"
  },
  {
+  "id": "stasto-hammejirushi",
+  "maker": "スタンド・ストーンズ",
+  "name": "絶対に死なないハムスター セリフつきめじるしマスコット",
+  "url": "https://stasto.co.jp/products_ss/hammejirushi/",
+  "image": "https://stasto.co.jp/web/wp-content/uploads/2026/05/HumMejirushi.jpg",
+  "release": "2027-01",
+  "release_text": "2026年08月, 2027年01月発売",
+  "price": 300,
+  "first_seen": "2026-07-30"
+ },
+ {
   "id": "bandai-4582769911255000",
   "maker": "バンダイ",
   "name": "米津玄師 ミニCDコレクション",
@@ -34712,17 +34822,6 @@
   "release": "2026-08",
   "release_text": "2026年08月発売",
   "price": 400,
-  "first_seen": "2026-07-30"
- },
- {
-  "id": "stasto-hammejirushi",
-  "maker": "スタンド・ストーンズ",
-  "name": "絶対に死なないハムスター セリフつきめじるしマスコット",
-  "url": "https://stasto.co.jp/products_ss/hammejirushi/",
-  "image": "https://stasto.co.jp/web/wp-content/uploads/2026/05/HumMejirushi.jpg",
-  "release": "2026-08",
-  "release_text": "2026年08月発売",
-  "price": 300,
   "first_seen": "2026-07-30"
  },
  {
@@ -37136,6 +37235,17 @@
   "release": null,
   "release_text": null,
   "first_seen": "2026-07-18"
+ },
+ {
+  "id": "stasto-suchunozokimi",
+  "maker": "スタンド・ストーンズ",
+  "name": "もっちりアニマル 水中のぞき見マスコット",
+  "url": "https://stasto.co.jp/products_ss/suchunozokimi/",
+  "image": "https://stasto.co.jp/web/wp-content/uploads/2026/02/SuichuNozokimi.jpg",
+  "release": "2027-01",
+  "release_text": "2026年06月, 2027年01月発売",
+  "price": 300,
+  "first_seen": "2026-07-17"
  },
  {
   "id": "stasto-mocchiripappy",
@@ -40638,17 +40748,6 @@
   "release": "2026-06",
   "release_text": "2026年02月, 2026年06月発売",
   "price": 400,
-  "first_seen": "2026-07-17"
- },
- {
-  "id": "stasto-suchunozokimi",
-  "maker": "スタンド・ストーンズ",
-  "name": "もっちりアニマル 水中のぞき見マスコット",
-  "url": "https://stasto.co.jp/products_ss/suchunozokimi/",
-  "image": "https://stasto.co.jp/web/wp-content/uploads/2026/02/SuichuNozokimi.jpg",
-  "release": "2026-06",
-  "release_text": "2026年06月発売",
-  "price": 300,
   "first_seen": "2026-07-17"
  },
  {
