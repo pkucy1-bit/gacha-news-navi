@@ -1,5 +1,60 @@
 [
  {
+  "id": "stasto-onemudandadan03",
+  "maker": "スタンド・ストーンズ",
+  "name": "おねむたん TVアニメ『ダンダダン』vol.3",
+  "url": "https://stasto.co.jp/products_ss/onemudandadan03/",
+  "image": "https://stasto.co.jp/web/wp-content/uploads/2026/08/OnemutanDandadan03.jpg",
+  "release": "2026-12",
+  "release_text": "2026年12月発売",
+  "price": 400,
+  "first_seen": "2026-12-29"
+ },
+ {
+  "id": "gnews-47515a3e00a46dd3",
+  "kind": "news",
+  "maker": "Hobby JAPAN Web",
+  "name": "HGシリーズ『HUNTER×HUNTER』第2弾は幻影旅団をフィーチャー！団長のクロロをはじめ、主要キャラクター4人をラインナップ【ガシャポン®最新情報】",
+  "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBBVHNHX2tITWZnX2czN1FON1BfLWU0dkZiV3dfS3d5eTNsTTk2TkRPaGFzNkJqOUZOTXE2cDBNazVQTTI5UjFnSQ?oc=5",
+  "date": "Mon, 28 Dec 2026 11:04:59",
+  "release": null,
+  "release_text": null,
+  "first_seen": "2026-12-29"
+ },
+ {
+  "id": "gnews-20465f09b148d1c1",
+  "kind": "news",
+  "maker": "インサイド",
+  "name": "ガシャポン『パラッパラッパー』の仲間たちがめじるしアクセサリーに！主人公・パラッパをはじめ、チョップチョップ マスター オニオン含む全5種",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16b2dHeTE5YVkzUXZSeXQ3UEVEcmk2eDI2d3l0TmJnQmNmcllZTmkwTHJzTWlFdVluem1CRXJhaXAxZHNHTnpJZTkxV3dTNk1Pd3JGV3hXbFRSbFBEQkU1UEpZS3Q0eWwwSWc?oc=5",
+  "date": "Mon, 28 Dec 2026 00:45:03",
+  "release": null,
+  "release_text": null,
+  "first_seen": "2026-12-29"
+ },
+ {
+  "id": "gnews-3d5f8b1cd1fdbe00",
+  "kind": "news",
+  "maker": "PR TIMES",
+  "name": "アーティストの作品アートワークやロゴをデザインしたカプセルトイシリーズ最新作「BLANKEY JET CITY（ブランキー・ジェット・シティ）」12月11日(金)より2シリーズ同時に順次発売！",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRX19PLTRxckpnX01YZTYxRDRmNDVTdjV5N0ZONW4xZzVEVGo5eEVkck44aThCQVJ3N0tQQ2tHYlFQNzhwTWZPWWtqQ1JYbFpIVzVvVFJVSDduWHE3QzR0Wk9fbW1TSlRqeTNj?oc=5",
+  "date": "Wed, 09 Dec 2026 08:00:00",
+  "release": null,
+  "release_text": null,
+  "first_seen": "2026-12-29"
+ },
+ {
+  "id": "gnews-18db2985a3a89a1f",
+  "kind": "news",
+  "maker": "玩具人 TOY PEOPLE",
+  "name": "BRIGHT LINK「治安のわるいハムスター くちょくらえ フロッキーマスコットコレクション」カプセルトイ、中指を立てた挑発ポーズがシュールかわいい！",
+  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9GLWl1SEZFTzlnNFhXNFBmTXY1OGV1UFZYd0JwX01Ob3FYQXRvX2dBRDhRQzBiTmIwcVJQY2hNM2dKdFFkb3FSYU9tZUgzZU5o?oc=5",
+  "date": "Mon, 28 Dec 2026 10:16:20",
+  "release": null,
+  "release_text": null,
+  "first_seen": "2026-12-29"
+ },
+ {
   "id": "gnews-5e6c2e13ea06aa32",
   "kind": "news",
   "maker": "PR TIMES",
@@ -1114,7 +1169,7 @@
   "maker": "インサイド",
   "name": "ガシャポン「コードギアス 反逆のルルーシュ」めじるしアクセサリーが発売！20th衣装ver.ルルーシュやC.C.など全5種",
   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZMkQxQko3YUpTaDlwUldtUFE3VHNESnNmcl8tRmswZlRHb3JmTi1YdkJvVkZGYWVha1NMdDA5VHZzdThuUmI1TjJVclJVSmUxam8xVWVGb3JZR2VsYTk0NjFxZWhEMUVLQkE?oc=5",
-  "date": "Sat, 19 Dec 2026 22:10:03",
+  "date": "Sun, 20 Dec 2026 08:00:00",
   "release": null,
   "release_text": null,
   "first_seen": "2026-12-21"
@@ -2037,7 +2092,7 @@
   "maker": "インサイド",
   "name": "「ストライクフリーダムガンダム」が、胸像ガシャポン「MSメカニカルバスト」に再登場！カラーリング新たなSPECIAL弾として1月発売",
   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GSGRTMXF2aFVkdE9qWEl3aXdKMG5PeWo3ZGpza3JsMC1QVEtVcW52RS1FWUoyMjM5ajItRmVVQWMtS0xxbVo1RWRJb2I2MG5uY1B3ajhnYllEcExwdDVsR3FDMUU5Z0xUSHc?oc=5",
-  "date": "Mon, 14 Dec 2026 11:45:02",
+  "date": "Mon, 14 Dec 2026 08:00:00",
   "release": null,
   "release_text": null,
   "first_seen": "2026-12-15"
