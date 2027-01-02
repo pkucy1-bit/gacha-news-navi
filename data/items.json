@@ -1,5 +1,93 @@
 [
  {
+  "id": "gnews-669a14f5ba8b5f8f",
+  "kind": "news",
+  "maker": "PR TIMES",
+  "name": "ケンエレファント、2027年2月発売のカプセルトイ新製品9アイテムを発表",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oMVltLTVRdm85QmVNU3RNXy1valpUZm5NaTNDcmRhUWs5eGFRMVAwaS0zN0hsbmltQXBvWXZ6cXM2WktoZ0I1MXAweGlfY2xDREltVkZSYTFTZ3FPc0ZUY09vOV93NXVlYm1z?oc=5",
+  "date": "Thu, 22 Oct 2026 07:00:00",
+  "release": "2027-02",
+  "release_text": "2027年2月",
+  "first_seen": "2027-01-02"
+ },
+ {
+  "id": "gnews-401d72ef4f245b74",
+  "kind": "news",
+  "maker": "玩具人 TOY PEOPLE",
+  "name": "ガシャポン「MARVEL めじるしアクセサリー」が2027年1月第5週発売！インフィニティ・ガントレットやムジョルニアなど全6種",
+  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0tUk9mSVdEajdUNVNQck5DZ0dRMlotZi1XWlhTS3g0NHpuRTFlWElHZnlNSm5qbkc1aEt2aEJNcjRpRFBWNWZsNDAwaHczVWlM?oc=5",
+  "date": "Fri, 01 Jan 2027 05:53:08",
+  "release": "2027-01",
+  "release_text": "2027年1月",
+  "first_seen": "2027-01-02"
+ },
+ {
+  "id": "gnews-f60412eef398685d",
+  "kind": "news",
+  "maker": "Yahoo!ニュース",
+  "name": "ガンケシが令和版「ガシャポン戦士ZERO」として復活！ガンダムX、プロヴィデンスら15種収録の“第3弾”が1月第4週発売",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtQ3RFVzhsYW5MMGtEUHptc21UUFRiT1ozdk1IOW1QOUVONU1vSFBGVG4xcGdYaTFCeUMyYzVwSW1nUDhURDJFSUtjQUFZU0dVMUxOOUNfekNnRFpjUHZQR0hNbmhqMjRaMnhFZTZ5V1Nudm9iTkNRNk91dGx4YzA?oc=5",
+  "date": "Fri, 01 Jan 2027 00:45:02",
+  "release": null,
+  "release_text": null,
+  "first_seen": "2027-01-02"
+ },
+ {
+  "id": "gnews-3129635ce603f097",
+  "kind": "news",
+  "maker": "インサイド",
+  "name": "「ウルトラマン」がガシャポン新シリーズ「CAPSULEVERSE」に登場！ティガ、セブンなど全4種がカプセルから飛び出す",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zOFVDM2Z6bmlnTWZ2MEFzRUlQc3Y1WmY0R0xMRTE3NldqT1BBMlpGdmFmS3ZKR1dkMUZsVnlLd2JjQnJNQ05MOXd3SDJsLUtOam9JUlNfM2JzMEhaaVZPakw3bVd4eXg0MlE?oc=5",
+  "date": "Fri, 01 Jan 2027 06:30:03",
+  "release": null,
+  "release_text": null,
+  "first_seen": "2027-01-02"
+ },
+ {
+  "id": "gnews-d6a98c68978ad20a",
+  "kind": "news",
+  "maker": "Nintendo DREAM WEB",
+  "name": "ボールチェーンVer.とカニカンVer.の全10種！ガシャポン「星のカービィ つまんでつなげてますこっと」が1月第2週発売",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTWmRQaTJmcTdVWTU1c2l5d2ZYRTNEeWJqdVZIVE9kLVluMkg1RTNsQ1NZNHpERUd0SmdTbVhFaE5ySktTZGZwelJMaWMzMXc?oc=5",
+  "date": "Fri, 01 Jan 2027 06:04:45",
+  "release": null,
+  "release_text": null,
+  "first_seen": "2027-01-02"
+ },
+ {
+  "id": "gnews-2a41b40b70d25bd0",
+  "kind": "news",
+  "maker": "インサイド",
+  "name": "ちょこんと全身のグローグー、頭だけのダース・ベイダー！全6種の「STAR WARS めじるしアクセサリー」が、ガシャポンで1月第5週発売",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3aFRVY3ZsYmdOb3pKMEw3TEUxWjB3Y0FBRmZJNTI1d19PMmE1ck1rbjhNTFp3RGRQbWVGSmRJYUZ1dlJ3VVVMTFNsbnpfTzhKRnpSRTRvUkpyWVMwVWU2NmIxdmY5QTNpeHc?oc=5",
+  "date": "Fri, 01 Jan 2027 05:00:03",
+  "release": null,
+  "release_text": null,
+  "first_seen": "2027-01-02"
+ },
+ {
+  "id": "gnews-6bd29eabd65e0307",
+  "kind": "news",
+  "maker": "インサイド",
+  "name": "ガンケシが令和版「ガシャポン戦士ZERO」として復活！ガンダムX、プロヴィデンスら15種収録の“第3弾”が1月中旬発売",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CUE5nNUw5b2Rud1VSc21HV3RSbGJzMjdnUW5VMGVNTGtOMEQ0aDg3dkZISFMxRjY3WkZEbzNOalc0Q2xsa1NHMDhKc091YzdieVRoRGtBREZXaWljSDRELWVYcDR5UlF0SUE?oc=5",
+  "date": "Fri, 01 Jan 2027 00:45:02",
+  "release": null,
+  "release_text": null,
+  "first_seen": "2027-01-02"
+ },
+ {
+  "id": "gnews-f2a8404690005c23",
+  "kind": "news",
+  "maker": "PR TIMES",
+  "name": "【カプセルトイ新商品】「ふわっとシマエナガちゃんダイカットポーチ」が11月30日（月）から順次発売！",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UVG9Cd3ptS2VDd3h2VXFwRUU0dzI2VDJFc3V3SVRCNzJaeEZhZFJfMG5mNFlEcTVVSzYyNFQwQUhIZXFnQWwzSFc1VDRlYzlabzQ2bUtFazJHZzVURUpScW1uZ3I3QUFkTURN?oc=5",
+  "date": "Thu, 26 Nov 2026 08:00:00",
+  "release": null,
+  "release_text": null,
+  "first_seen": "2027-01-02"
+ },
+ {
   "id": "bandai-4570118184658000",
   "maker": "バンダイ",
   "name": "カナヘイの小動物 めじるしアクセサリー",
@@ -697,7 +785,12 @@
   "category": "ガシャポン",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770122046000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263734_1.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第4週",
+  "release": "2027-01",
+  "variety": "全5種",
+  "age": "15才以上",
+  "description": "アクリルパーツの好きな場所にマスコットのカニカンを通してぶら下げられる♪\nゆらゆら揺れるデザインがかわいい商品です★\n好きなマスコットに付け替えても可愛い！\n※本商品は、初回発売後、複数回の出荷を予定しております。"
  },
  {
   "id": "bandai-4582770122473000",
@@ -707,17 +800,12 @@
   "category": "ガシャポン",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770122473000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263773_1.jpg",
-  "first_seen": "2027-01-01"
- },
- {
-  "id": "bandai-4582770122480000",
-  "maker": "バンダイ",
-  "name": "＠CTION RIDE(アクションライド) 仮面ライダー7",
-  "price": 500,
-  "category": "ガシャポン",
-  "url": "https://gashapon.jp/products/detail.php?jan_code=4582770122480000",
-  "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263785_1.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第5週",
+  "release": "2027-01",
+  "variety": "全6種",
+  "age": "15才以上",
+  "description": "マスコットとシリコンバンドがセットになった新たなチャームシリーズ「カラフルマルチチャーム」に『仮面ライダーシリーズ』から第2弾が登場！\nシリコンバンドは長さ調節ができるため、バッグにつけたりコードまとめにつかったり・・使い方たくさん！\nさらにシリコンバンドをとりはずしてマスコット部分だけをチャームとしても使えます！マスコットはバイクに乗った状態の満足感のあるボリュームで、ぶら下げてゆらゆら動くことでバイクならではの動きを表現しています！"
  },
  {
   "id": "bandai-4582770122541000",
@@ -727,7 +815,12 @@
   "category": "ガシャポン",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770122541000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263781_1.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第5週",
+  "release": "2027-01",
+  "variety": "全5種",
+  "age": "15才以上",
+  "description": "MINECRAFT（マインクラフト）のめじるしアクセサリーが2弾が登場！付属のわっかで傘やペットボトルに付けられる★\n※本商品は、初回発売後、複数回の出荷を予定しております。"
  },
  {
   "id": "bandai-4582770122640000",
@@ -737,7 +830,12 @@
   "category": "プレミアム",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770122640000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263816_1.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第4週",
+  "release": "2027-01",
+  "variety": "全3種",
+  "age": "15才以上",
+  "description": "「MOBILE SUIT ENSEMBLE」シリーズより大型のモビルスーツや武装の大きなモビルスーツがプレミアム弾としてガシャポン展開スタート！シリーズ第一弾は「インフィニットジャスティスガンダム弐式」と「ズゴック(SEED FREEDOM Ver.)」がラインナップ！"
  },
  {
   "id": "bandai-4582770122817000",
@@ -747,7 +845,12 @@
   "category": "ガシャポン",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770122817000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263739_2.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第4週",
+  "release": "2027-01",
+  "variety": "全5種",
+  "age": "15才以上",
+  "description": "どこでもいっしょからセリフが入ったプレートが付属するスイングマスコットが登場！"
  },
  {
   "id": "bandai-4582770122886000",
@@ -757,7 +860,12 @@
   "category": "プレミアム",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770122886000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263815_1.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第4週",
+  "release": "2027-01",
+  "variety": "全4種",
+  "age": "15才以上",
+  "description": "人気のはしもとみおのウルトラ怪獣彫ってみた。シリーズ第4弾。今回も人気の怪獣をラインナップしております。"
  },
  {
   "id": "bandai-4582770129076000",
@@ -767,7 +875,12 @@
   "category": "ガシャポン",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770129076000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263732_1.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第5週",
+  "release": "2027-01",
+  "variety": "全7種",
+  "age": "15才以上",
+  "description": "“Winnie the Pooh”のフロッキー仕様のめじるしアクセサリーが登場！\n傘の取っ手やペンなどいろいろな持ち物に“めじるし”をつけられる便利なカニカン付きチャーム！\n※本商品は、初回発売後、複数回の出荷を予定しております。"
  },
  {
   "id": "bandai-4582770129724000",
@@ -777,7 +890,12 @@
   "category": "ガシャポン",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770129724000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263731_1.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第5週",
+  "release": "2027-01",
+  "variety": "全5種",
+  "age": "15才以上",
+  "description": "mofusand（モフサンド）のめじるしアクセサリー第5弾！\n持ち物に付けるだけで癒される羊姿で登場！\n※本商品は、初回発売後、複数回の出荷を予定しております。"
  },
  {
   "id": "bandai-4582770129793000",
@@ -787,7 +905,12 @@
   "category": "ガシャポン",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770129793000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263780_1.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第5週",
+  "release": "2027-01",
+  "variety": "全5種",
+  "age": "15才以上",
+  "description": "リップクリームなどに付けても、そのままフェイス型のマスコットチャームとして身に着けてもかわいいマスコットキャップチャームにたまごっちが登場です！\n※リップクリームの形状やサイズによっては装着できません。"
  },
  {
   "id": "bandai-4582770129847000",
@@ -797,7 +920,12 @@
   "category": "ガシャポン",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770129847000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263824_1.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第5週",
+  "release": "2027-01",
+  "variety": "全5種",
+  "age": "15才以上",
+  "description": "ナルミヤキャラクターズのエンジェルブルー・デイジーラヴァーズより、マスコット部分とシリコンバンドの色がリンクしていて可愛いカラフルなチャームが登場！\nシリコンバンドは長さ調節ができるため、バッグにつけたりコードまとめにつかったり・・使い方たくさん！\nさらにシリコンバンドをとりはずしてマスコット部分だけをチャームとしても使えます！\n※本商品は、初回発売後、複数回の出荷を予定しております。"
  },
  {
   "id": "bandai-4582770129861000",
@@ -807,7 +935,12 @@
   "category": "ガシャポン",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770129861000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263772_1.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第5週",
+  "release": "2027-01",
+  "variety": "全6種",
+  "age": "15才以上",
+  "description": "STAR WARSのめじるしアクセサリーが登場！\n※本商品は、初回発売後、複数回の出荷を予定しております。"
  },
  {
   "id": "bandai-4582770129892000",
@@ -817,7 +950,12 @@
   "category": "ガシャポン",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770129892000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263779_1.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第5週",
+  "release": "2027-01",
+  "variety": "全6種",
+  "age": "15才以上",
+  "description": "MARVELのめじるしアクセサリーが登場！\n※本商品は、初回発売後、複数回の出荷を予定しております。"
  },
  {
   "id": "bandai-4582770129922000",
@@ -827,7 +965,12 @@
   "category": "ガシャポン",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770129922000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263771_1.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第4週",
+  "release": "2027-01",
+  "variety": "全5種",
+  "age": "15才以上",
+  "description": "「MINECRAFT」の「まちぼうけ」2弾が登場！集めて並べて楽しいシリーズです！"
  },
  {
   "id": "bandai-4582770130041000",
@@ -837,7 +980,12 @@
   "category": "ガシャポン",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770130041000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263718_2.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第4週",
+  "release": "2027-01",
+  "variety": "全6種",
+  "age": "15才以上",
+  "description": "アイカツスターズ！からガシャポンオリジナルのデフォルメが可愛いめじるしアクセサリーが登場！"
  },
  {
   "id": "bandai-4582770130515000",
@@ -847,7 +995,12 @@
   "category": "ガシャポン",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770130515000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263800_1.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第5週",
+  "release": "2027-01",
+  "variety": "全8種",
+  "age": "15才以上",
+  "description": "名曲ぞろいなTVアニメ『涼宮ハルヒの憂鬱』の楽曲が、ミニCDコレクションになって登場！"
  },
  {
   "id": "bandai-4582770139655000",
@@ -857,7 +1010,12 @@
   "category": "ガシャポン",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770139655000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263726_1.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第4週",
+  "release": "2027-01",
+  "variety": "全5種",
+  "age": "15才以上",
+  "description": "MARY QUANTのめじるしアクセサリーが登場！カラフルな全5種です。"
  },
  {
   "id": "bandai-4582770140088000",
@@ -867,7 +1025,12 @@
   "category": "ガシャポン",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770140088000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263724_1.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第4週",
+  "release": "2027-01",
+  "variety": "全6種",
+  "age": "15才以上",
+  "description": "ユニコーンやうさぎの着ぐるみをかぶったパワーパフ ガールズ3人の可愛いスイングが登場♪着ぐるみ部分にフロッキー加工を施したふわふわバージョンです！"
  },
  {
   "id": "bandai-4582770140194000",
@@ -877,7 +1040,12 @@
   "category": "フラット",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770140194000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263823_1.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第4週",
+  "release": "2027-01",
+  "variety": "全4種",
+  "age": "15才以上",
+  "description": "ラバーチャームに文字パーツをはめ込んで使うおなまえチャームが登場！\n推し活にもぴったり♪"
  },
  {
   "id": "bandai-4582770141368000",
@@ -887,7 +1055,12 @@
   "category": "ガシャポン",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770141368000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263722_2.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第4週",
+  "release": "2027-01",
+  "variety": "全5種",
+  "age": "15才以上",
+  "description": "おきばり姿のねこちゃんと、運がつくかも…？なお守りチャームの2連仕様！\n一生懸命がんばるねこちゃんと、キラキラ輝く茶色のビーズチャームで、「ここぞ！」という時を応援してくれるめじるしアクセサリーです♪\n※効果を保証するものではありません。"
  },
  {
   "id": "bandai-4582770149463000",
@@ -897,7 +1070,12 @@
   "category": "ガシャポン",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770149463000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263721_2.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第5週",
+  "release": "2027-01",
+  "variety": "全5種",
+  "age": "15才以上",
+  "description": "クールでかわいいモノトーンマスコットが登場！\nモンチッチたちは2006年頃に発売された大人気商品を元にデザイン！ベビチッチとチムたんはガシャポンオリジナルです♡\n※本商品は、初回発売後、複数回の出荷を予定しております。"
  },
  {
   "id": "bandai-4582770190601000",
@@ -907,7 +1085,12 @@
   "category": "ガシャポン",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770190601000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263716_1.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第5週",
+  "release": "2027-01",
+  "variety": "全4種",
+  "age": "15才以上",
+  "description": "クリアマスコットの中に様々なビーズを閉じ込め、目と口にはゴールドをあしらったマスコット、Glint Seriesに新色が登場！"
  },
  {
   "id": "bandai-4570118181466000",
@@ -917,7 +1100,12 @@
   "category": "ガシャポン",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4570118181466000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263825_1.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第3週",
+  "release": "2027-01",
+  "variety": "全5種",
+  "age": "3才以上",
+  "description": "大人気のアンパンマンミニ家電シリーズ第7弾が登場！ワンプッシュギミックなので小さいお子様でも簡単に楽しく遊べます♪"
  },
  {
   "id": "bandai-4570118181800000",
@@ -927,7 +1115,12 @@
   "category": "ガシャポン",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4570118181800000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263760_1.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第4週",
+  "release": "2027-01",
+  "variety": "全8種",
+  "age": "15才以上",
+  "description": "大人気！ B.LEAGUEマスコットがカラフルマルチチャームに♪鞄につけたりコードをまとめたりマルチに使えるチャームです！\n「りそなグループ B.LEAGUE ALL-STAR GAME WEEKEND 2027 IN AICHI-NAGOYA」にて1/15(金)より先行販売を行います。\n詳しくはイベント特設サイトをご覧ください。\nhttps://www.bleague.jp/all-stargame2027/"
  },
  {
   "id": "bandai-4570118182005000",
@@ -937,7 +1130,12 @@
   "category": "ガシャポン",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4570118182005000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263826_1.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第3週",
+  "release": "2027-01",
+  "variety": "全6種",
+  "age": "3才以上",
+  "description": "人気のアンパンマントレインシリーズ第三弾！連結して走らせるとアンパンマンたちが楽しくうごくよ！ぜんまい付き車両と手転がし車両があるよ。\n※本商品は、初回発売後、複数回の出荷を予定しております。"
  },
  {
   "id": "bandai-4570118185013000",
@@ -947,7 +1145,12 @@
   "category": "ガシャポン",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4570118185013000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263777_1.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第3週",
+  "release": "2027-01",
+  "variety": "全5種",
+  "age": "15才以上",
+  "description": "大人気ホラーゲーム『Poppy Playtime』のキャラクターがパッケージに入った可愛いミニチュアになって登場！"
  },
  {
   "id": "bandai-4570118187024000",
@@ -957,7 +1160,12 @@
   "category": "ガシャポン",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4570118187024000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263796_1.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第3週",
+  "release": "2027-01",
+  "variety": "全11種",
+  "age": "6才以上",
+  "description": "カラフルピーチから手づくりチョコチャームが登場！"
  },
  {
   "id": "bandai-4582770026641000",
@@ -967,7 +1175,12 @@
   "category": "ガシャポン",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770026641000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263768_1.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第3週",
+  "release": "2027-01",
+  "variety": "全5種",
+  "age": "15才以上",
+  "description": "ドズル社のメンバーが「おともだち」をぎゅーっと抱きしめたマスコットフィギュアが登場！"
  },
  {
   "id": "bandai-4582770027778000",
@@ -977,7 +1190,12 @@
   "category": "プレミアム",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770027778000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263819_1.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第3週",
+  "release": "2027-01",
+  "variety": "全6種",
+  "age": "15才以上",
+  "description": "最初期の怪獣ソフビ「ブルマァクの怪獣シリーズ」が、ミニチュアのカプセルフィギュアになって登場！\n昭和レトロを感じることが出来る可愛い商品です！"
  },
  {
   "id": "bandai-4582770054101000",
@@ -987,7 +1205,12 @@
   "category": "ガシャポン",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770054101000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263775_1.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第3週",
+  "release": "2027-01",
+  "variety": "全4種",
+  "age": "15才以上",
+  "description": "懐かしいプリキュアの場面写が見える！覗いて楽しいカチカチムービーカメラが登場♪"
  },
  {
   "id": "bandai-4582770054118000",
@@ -997,7 +1220,12 @@
   "category": "ガシャポン",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770054118000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263803_1.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第3週",
+  "release": "2027-01",
+  "variety": "全6種",
+  "age": "3才以上",
+  "description": "雲や月の上で眠る姿が可愛いぷちきゅあのマスコットが登場！\n指で押すとゆらゆら揺れる、飾って遊んで楽しいフィギュアシリーズです！"
  },
  {
   "id": "bandai-4582770054217000",
@@ -1007,7 +1235,12 @@
   "category": "ガシャポン",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770054217000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263802_2.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第4週",
+  "release": "2027-01",
+  "variety": "全5種",
+  "age": "15才以上",
+  "description": "ドラえもんからミニチュアパッケージチャームが登場！\n身に着けても飾っても可愛いシリーズです！\nパッケージの中には立体のフィギュアが入っています♪"
  },
  {
   "id": "bandai-4582770054835000",
@@ -1017,7 +1250,12 @@
   "category": "ガシャポン",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770054835000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263765_1.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第4週",
+  "release": "2027-01",
+  "variety": "全5種",
+  "age": "15才以上",
+  "description": "サンリオキャラクターズがフェアリーになっちゃった♡魔法のようなきらめきを感じられるデザインのスイングが登場！\n※本商品は、初回発売後、複数回の出荷を予定しております。"
  },
  {
   "id": "bandai-4582770055078000",
@@ -1027,7 +1265,12 @@
   "category": "プレミアム",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770055078000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263818_1.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第3週",
+  "release": "2027-01",
+  "variety": "全3種",
+  "age": "15才以上",
+  "description": "赤ちゃん姿のしんちゃん・ネネちゃん・ボーちゃんのぬいぐるみが登場！つやっとしたPVC製フェイス×ふわふわぬいぐるみの異素材ミックス仕様でトレンド感も抜群！"
  },
  {
   "id": "bandai-4582770055696000",
@@ -1037,7 +1280,12 @@
   "category": "ガシャポン",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770055696000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263762_1.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第3週",
+  "release": "2027-01",
+  "variety": "全4種",
+  "age": "15才以上",
+  "description": "『ゴジラ』から映画館の定番フードから“ひょっこり”飛び出す新チャームアイテムが登場！本商品オリジナルデザインの可愛らしいチャームです。"
  },
  {
   "id": "bandai-4582770069280000",
@@ -1047,7 +1295,12 @@
   "category": "ガシャポン",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770069280000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263791_1.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第4週",
+  "release": "2027-01",
+  "variety": "全15種",
+  "age": "15才以上",
+  "description": "ガシャポン戦士シリーズ SDガンダムワールド(通称：ガンケシ)が令和版「ガシャポン戦士ZERO」として復活！当時の約2頭身のフォルムを残しつつも、精巧かつスタイリッシュなデザインに。シリーズ第3弾もぜひコレクションください！\n※1/9～1/11「GUNDAM-Con」にて先行販売実施！"
  },
  {
   "id": "bandai-4582770069389000",
@@ -1057,7 +1310,12 @@
   "category": "ガシャポン",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770069389000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263790_1.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第3週",
+  "release": "2027-01",
+  "variety": "全5種",
+  "age": "15才以上",
+  "description": "手に乗せやすいデザインで、飾り方・撮り方いろいろ楽しめる「おてのりーず！」がアニメ「ハイキュー!!」より登場！手に乗せていろんなところへ連れて行って楽しんでください♪"
  },
  {
   "id": "bandai-4582770070453000",
@@ -1067,7 +1325,12 @@
   "category": "ガシャポン",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770070453000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263752_1.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第3週",
+  "release": "2027-01",
+  "variety": "全4種",
+  "age": "15才以上",
+  "description": "ふわっと光って可愛い♪ライトマスコットが登場です。電池交換可能で長く楽しめます！"
  },
  {
   "id": "bandai-4582770070996000",
@@ -1077,7 +1340,12 @@
   "category": "ガシャポン",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770070996000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263789_1.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第3週",
+  "release": "2027-01",
+  "variety": "全6種",
+  "age": "15才以上",
+  "description": "大人気の「クレヨンしんちゃん めじるしアクセサリー３」が、ふわふわ質感のフロッキー仕様めじるしアクセサリーになって登場！\n※本商品は、初回発売後、複数回の出荷を予定しております。"
  },
  {
   "id": "bandai-4582770081480000",
@@ -1087,7 +1355,12 @@
   "category": "ガシャポン",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770081480000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263788_1.jpg",
-  "first_seen": "2027-01-01"
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第3週",
+  "release": "2027-01",
+  "variety": "全5種",
+  "age": "15才以上",
+  "description": "フェイクスイーツ作家「MilkyHug」のかわいいわんちゃんの作品がめじるしアクセサリーになりました。"
  },
  {
   "id": "bandai-4582770094787000",
@@ -1097,6 +1370,21 @@
   "category": "ガシャポン",
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770094787000",
   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263745_1.jpg",
+  "first_seen": "2027-01-01",
+  "release_text": "2027年1月 第3週",
+  "release": "2027-01",
+  "variety": "全6種",
+  "age": "15才以上",
+  "description": "「牧場物語」シリーズに登場した歴代ウシさんたちを集めためじるしアクセサリーが登場！\n※本商品は、初回発売後、複数回の出荷を予定しております。"
+ },
+ {
+  "id": "bandai-4582770122480000",
+  "maker": "バンダイ",
+  "name": "＠CTION RIDE(アクションライド) 仮面ライダー7",
+  "price": 500,
+  "category": "ガシャポン",
+  "url": "https://gashapon.jp/products/detail.php?jan_code=4582770122480000",
+  "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263785_1.jpg",
   "first_seen": "2027-01-01"
  },
  {
@@ -2306,7 +2594,7 @@
   "maker": "PR TIMES",
   "name": "【山崎実業 新商品のお知らせ】お気に入りのカプセルトイを飾りながら収納できる壁付け収納棚や、マグネット付きのシリコーンバンドなど、新商品が発売になりました。",
   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96Qll5WEhEWmxHdE5RSzV5eW8yeUdRdlJaU1hXRW9UU3RSUGdVdG9mTG5GYjcwM1UzVmVfaE16Y1pzVTI0YXBfU2tDRVdraU50X0lfNzZicVMtZEN0bGRkVnRwWUIyMXVfSTNj?oc=5",
-  "date": "Tue, 22 Dec 2026 07:30:01",
+  "date": "Tue, 22 Dec 2026 08:00:00",
   "release": null,
   "release_text": null,
   "first_seen": "2026-12-23"
